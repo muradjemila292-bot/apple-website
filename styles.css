@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #1d1d1f;
+}
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 50px;
+  background-color: rgba(245, 245, 247, 0.8);
+  z-index: 1000;
+}
+ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+li {
+  font-size: 11px;
+  padding: 20px 20px;
+}
+a {
+  text-decoration: none;
+  color: #1d1d1f;
+}
+i {
+  font-size: 16px;
+}
+h1 {
+  font-size: 3.5em;
+  padding-top: 35px;
+}
+h1 ~ p {
+  font-size: 24px;
+}
+.btn {
+  margin-top: 20px;
+}
+.btn1 {
+  display: inline-block;
+  background: rgb(0, 113, 227);
+  padding: 13px 25px;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  margin-right: 10px;
+}
+.btn2 {
+  border: 1px solid rgb(0, 113, 227);
+  color: rgb(0, 113, 227);
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.btn2:hover {
+  color: #ffffff;
+  background-color: rgb(0, 113, 227);
+}
+.hero1 {
+  background-image: url(./images/macbook);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  margin-top: 40px;
+}
+.hero1 h1 {
+  padding-top: 50px;
+}
+.hero2 {
+  background-image: url(./images/iphone);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  margin-top: 10px;
+}
+.hero2 h1 ~ p {
+  margin: 10px 0 20px;
+}
+.gradient {
+  display: inline-block;
+  background: linear-gradient(to right, cyan, magenta, orange);
+  background-clip: text;
+  color: transparent;
+  padding-top: 25px;
+  font-size: 20px;
+}
+.g2 {
+  margin-top: 280px;
+}
+.bubble {
+  width: 100%;
+  height: 100vh;
+  background-image: url(./images/bubble.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.p1,
+.p2,
+.p3 {
+  width: 280px;
+  background-color: #0071e3;
+  position: relative;
+  color: white;
+  font-size: 2.2rem;
+  font-weight: bold;
+  border-radius: 40px;
+}
+.p1::after {
+  content: url(./images/ipad-sticker.png);
+  left: 235px;
+  top: 60px;
+  position: absolute;
+  bottom: 42px;
+}
+.p1::before {
+  content: url(./images/hero_sticker.png);
+  left: 205px;
+  top: -15px;
+  position: absolute;
+  z-index: 1;
+}
+.p1 {
+  margin-top: 50px;
+  margin-bottom: 10px;
+  padding: 20px 30px;
+}
+.p2 {
+  padding: 5px;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+.p3 {
+  padding: 20px 20px;
+  position: relative;
+}
+.p3::before {
+  content: url(./images/hero_sticker_genmoji__dixanrcsc2gm_mediumtall.png);
+  left: -20px;
+  position: absolute;
+  top: -18px;
+}
+.shop {
+  margin-top: 30px;
+}
+.hero3 {
+  padding: 15px;
+  gap: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.ipad {
+  background-image: url(./images/ipad);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.g3 {
+  margin-top: 350px;
+  font-size: 16px;
+}
+.macbook {
+  background-image: url(./images/promacbook);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.macbook h1 {
+  color: #fff;
+  font-size: 35px;
+  margin-top: 25px;
+}
+.par {
+  color: #fff;
+  margin-top: 8px;
+}
+.hero4 {
+  padding: 0 15px;
+  gap: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.watch {
+  background-image: url(./images/watch);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.watch h1 {
+  margin-top: 20px;
+}
+.airpod {
+  background-image: url(./images/proairpod);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.airpod h1 {
+  margin-top: 400px;
+  color: #fff;
+  font-size: 35px;
+}
+.para {
+  font-size: 20px;
+  color: #fff;
+}
+sup {
+  font-size: 11px;
+}
+.hero3 .btn1,
+.btn2,
+.hero4 .btn1,
+.btn2,
+.hero5 .btn1,
+.btn2 {
+  padding: 10px 15px;
+}
+.hero5 {
+  padding: 15px;
+  gap: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.tradein {
+  background-image: url(./images/promo\ iphone);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
+.tradein p {
+  font-size: 20px;
+}
+.card {
+  background-image: url(./images/apple\ card);
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+}
